@@ -1,0 +1,18 @@
+{
+  "manifest": 1,
+  "id": "hello-python",
+  "name": "Hello (Python)",
+  "version": "0.2.0",
+  "description": "An example module: tells the time and keeps notes, with a setting, an event, notices and a page of its own. Copy it to start your own.",
+  "author": "SINNON.NET",
+  "license": "MIT",
+  "run": ["python", "main.py"],
+  "needs": ["python"],
+  "ui": "/ui/",
+  "settings": [
+    {"key": "greeting", "label": "Greeting", "default": "Hello", "help": "How it greets you when it tells the time."}
+  ],
+  "events": [
+    {"type": "note_saved", "about": "A note was saved (text: the note)."}
+  ]
+}
