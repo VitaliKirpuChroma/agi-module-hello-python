@@ -16,7 +16,7 @@ Copy it to start your own. The code follows SOLID: each file has one job,
 the parts depend on small interfaces, and only `main.py` wires the real
 ones together, so every part can be tested with fakes.
 
-Needs Python 3.9 or newer.
+Needs Python 3.10 or newer.
 
 ## Add it to your AGI
 
