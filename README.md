@@ -1,4 +1,23 @@
-# Hello (Python)
+<p align="center">
+  <a href="https://www.sinnon.net"><img src=".github/logo.svg" width="84" height="84" alt="SINNON.NET AGI"></a>
+</p>
+
+<h1 align="center">Hello (Python)</h1>
+
+<p align="center"><b>See everything a module can do, in one small Python module: tools for the agent, a setting, events that start automations, notices and a page of its own.</b></p>
+
+<p align="center">
+  <a href="../../actions/workflows/ci.yml"><img src="../../actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <a href="https://www.sinnon.net"><img src="https://img.shields.io/badge/for-SINNON.NET%20AGI-1f5fbf" alt="For SINNON.NET AGI"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.sinnon.net"><b>sinnon.net</b></a> ·
+  <a href="../../issues/new?template=request.yml">Request a module or a feature</a> ·
+  <a href="../../issues/new?template=problem.yml">Something does not work</a>
+</p>
 
 A finished example module for SINNON.NET AGI, in Python with the standard
 library only: no `pip install`. It shows everything a module can do:
@@ -12,7 +31,7 @@ library only: no `pip install`. It shows everything a module can do:
 - a **page** of its own (`/ui/`), shown on its page in the AGI's window:
   your notes, and a box to add one.
 
-Copy it to start your own. The code follows SOLID: each file has one job,
+Copy it to start your own. Each file has one job,
 the parts depend on small interfaces, and only `main.py` wires the real
 ones together, so every part can be tested with fakes.
 
@@ -137,3 +156,11 @@ Its tools reach the agent as `hello-python__<tool>`. Everything else:
 ## License
 
 MIT, see `LICENSE`.
+
+## Requests and help
+
+- A module you wish your AGI had, or something this one should do:
+  [request it](../../issues/new?template=request.yml).
+- Something does not work: [tell us](../../issues/new?template=problem.yml),
+  with what `agi module check` says.
+- SINNON.NET AGI itself: [sinnon.net](https://www.sinnon.net).
