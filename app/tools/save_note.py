@@ -9,7 +9,7 @@ from .base import Tool
 class SaveNote(Tool):
     name = "save_note"
     description = "Keep a short note in this module's notes."
-    input_schema = {"type": "object", "properties": {"text": {"type": "string"}}, "required": ["text"]}
+    input_schema = {"type": "object", "properties": {"text": {"type": "string", "description": "the note, one or two sentences"}}, "required": ["text"]}
     read_only = False
 
     def __init__(self, store: NoteStore, clock: Clock, agi: AgiClient):
